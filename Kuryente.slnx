@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Kuryente.Application/Kuryente.Application.csproj" />
+    <Project Path="src/Kuryente.Domain/Kuryente.Domain.csproj" />
+    <Project Path="src/Kuryente.Infrastructure/Kuryente.Infrastructure.csproj" />
+    <Project Path="src/Kuryente.Web/Kuryente.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Kuryente.Tests/Kuryente.Tests.csproj" />
+  </Folder>
+</Solution>
